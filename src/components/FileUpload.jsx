@@ -25,7 +25,7 @@ async function readErrorMessage(err) {
 function FileUpload() {
     const [file, setFile] = useState(null);
     const [model, setModel] = useState(SAMPLE_WEXBIM); // show the sample house on first load
-    const [modelName, setModelName] = useState("SampleHouse (sample)");
+    const [modelName, setModelName] = useState("Sample building (preloaded)");
     const [loading, setLoading] = useState(false);
     const [error, setError] = useState("");
 
